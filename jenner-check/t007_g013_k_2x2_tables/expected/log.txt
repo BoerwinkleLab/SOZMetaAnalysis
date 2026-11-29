@@ -1,0 +1,107 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          %let progname = g013.sas;
+4          ods pdf file = "g013.pdf"  style=styles.journal;
+5
+6          * input:
+7          * xref:
+8          * does: - K 2x2 tables
+9          *********************************************;
+10         libname X "";
+NOTE: Library X assigned path=.
+11         title "&progname:                        ";
+12         *********************************************;
+13
+14         * Example with two 2*2 tables;
+15         data A0;
+16           input study $ a b c d compar;
+17           label compar = "Modality";
+18           cards;
+26           run;
+NOTE: DATA WORK.A0
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.A0 has 7 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27
+28         *********************************************;
+29
+30         data A;
+31           set A0;
+32           count = a; row=1; col=1; output;
+33           count = b; row=1; col=2; output;
+34           count = c; row=2; col=1; output;
+35           count = d; row=2; col=2; output;
+36           keep study row col count;
+37           run;
+NOTE: DATA WORK.A
+
+
+NOTE: There were 7 observations read from the data set WORK.A0.
+NOTE: The data set WORK.A has 28 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+38
+39         *********************************************;
+40
+41         title2 "1. proc freq exact CI for the odds ratio in each table";
+42         proc freq data=A;
+43           tables row*col;
+44           exact oddsratio;
+45           weight count;
+46           by study;
+47           run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+48         *********************************************;
+49
+50         data B;
+51           set A0;
+52           row=1; y = a; m=a+b; output;
+53           row=2; y = c; m=c+d; output;
+54           keep study compar row y m;
+55           run;
+NOTE: DATA WORK.B
+
+
+NOTE: There were 7 observations read from the data set WORK.A0.
+NOTE: The data set WORK.B has 14 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+56         *********************************************;
+57
+58         * exact only;
+59         title2 "2. proc logistic, exactonly, by study";
+60         proc logistic data=B exactonly;
+61           class study compar row / param=ref;
+62           model y/m = row;
+63           exact row / estimate=odds;
+64           by study;
+65           run;
+NOTE: PROC LOGISTIC data=WORK.B
+
+66         *********************************************;
+67
+68         * exact only;
+69         title2 "3. Homogeniety of the O.R. assumed, exactonly, by compar";
+70         proc sort data=B; by compar; run;
+NOTE: PROC SORT data=WORK.B
+
+NOTE: There were 14 observations read from the data set WORK.B.
+NOTE: The data set WORK.B has 14 observations and 5 variables.
+NOTE: PROC SORT statement used.
+71         proc logistic data=B exactonly;
+72           class study compar row / param=ref;
+73           model y/m = study row;
+74           exact row / estimate=odds;
+75           by compar;
+76           run;
+NOTE: PROC LOGISTIC data=WORK.B
+
+77

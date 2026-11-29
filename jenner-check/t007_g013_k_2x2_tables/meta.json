@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_g013_k_2x2_tables",
+  "source_file": "g013.sas",
+  "source_blob_sha": "7883686731c32d56f3d3b1e675d6e8e6502eacf0",
+  "source_commit": "be5b8a2364710d916d715145de489032d01575bd",
+  "notes": "PROC FREQ and exact PROC LOGISTIC over K 2x2 tables; script unchanged"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_g009_exact_logistic",
+  "source_file": "g009.sas",
+  "source_blob_sha": "9e34d82462a79d852fbd9db086a8510fb00d8630",
+  "source_commit": "be5b8a2364710d916d715145de489032d01575bd",
+  "notes": "Exact logistic CIs for odds ratios per study; ma_data.csv replaced by inline datalines"
+}

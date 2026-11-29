@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_g002_exact_2x2_genmod",
+  "source_file": "g002.sas",
+  "source_blob_sha": "fc342a074be413fea6ea26b79c36206e68e5f707",
+  "source_commit": "be5b8a2364710d916d715145de489032d01575bd",
+  "notes": "Exact odds ratio, CMH and Poisson loglinear models on two 2x2 tables; script unchanged"
+}
