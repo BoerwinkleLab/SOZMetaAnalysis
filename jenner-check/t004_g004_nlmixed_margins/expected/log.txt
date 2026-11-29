@@ -1,0 +1,166 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          %let progname = g004.sas;
+4          ods pdf file = "g004.pdf" style=styles.journal;
+5
+6          * input: ma_data2.csv
+7
+8          * does: - Separate mixed models for the two margins
+9          *********************************************;
+10         libname X "";
+NOTE: Library X assigned path=.
+11         title "&progname: Separate mixed models for rsfMRI and comparative";
+12         %let csv = ma_data.csv;
+13         *********************************************;
+14
+15         title2 "&csv";
+16         data A;
+17           infile datalines dsd truncover;
+18           length id $ 32;
+19           input id $ modality modality_type a b c d;
+20           datalines;
+46         ;
+47         run;
+NOTE: DATA WORK.A
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: The data set WORK.A has 25 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+48
+49         data A;
+50           set A (rename=(a=y11 b=y10 c=y01 d=y00)); * rows=rsfMRI, cols=comparative;
+51           n = y00+y01+y10+y11;
+52           if not missing(n);
+53           y1d = y10 + y11;
+54           yd1 = y01 + y11;
+55           p1raw = y1d/n;
+56           p2raw = yd1/n;
+57           run;
+NOTE: DATA WORK.A
+
+
+NOTE: There were 25 observations read from the data set WORK.A.
+NOTE: The data set WORK.A has 25 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+58
+59         ******************************************************************;
+60         %macro m(y, pred, ttl, out);
+61         title2  &ttl;
+62         proc nlmixed data=A qpoints=25 cov corr ecov ecorr;
+63
+64           parms
+65             beta       2.1
+66             log_sigma  0.33
+67           ;
+68
+69           eta = u + beta;
+70           sigma   = exp(log_sigma);
+71           p = 1/(1+exp(-eta));
+72           model &y  ~ binomial(n, p);
+73           random u ~ normal(0, sigma*sigma) subject = id;
+74
+75           *ods output ParameterEstimates=PARMS  CovMatParmEst=COV ;
+76           predict eta out=&out (rename= pred=&pred);
+77
+78           run;
+79         %mend;
+80         ******************************************************************;
+81
+82         %m(y1d, eta1, "1. rsfMRI", PRED1);
+NOTE: PROC NLMIXED data=WORK.A
+
+NOTE: GCONV convergence criterion satisfied.
+NOTE: Wrote NLMIXED dataset: WORK.PRED1 (25 rows)
+NOTE: PROC NLMIXED completed.
+83
+84         data PRED1;
+85           set PRED1;
+86           p1 = 1/(1+exp(-eta1));
+87           p1l = 1/(1+exp(-lower));
+88           p1u = 1/(1+exp(-upper));
+89           run;
+NOTE: DATA WORK.PRED1
+
+
+NOTE: There were 25 observations read from the data set WORK.PRED1.
+NOTE: The data set WORK.PRED1 has 25 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+90
+91         proc sort data=PRED1; by n id; run;
+NOTE: PROC SORT data=WORK.PRED1
+
+NOTE: There were 25 observations read from the data set WORK.PRED1.
+NOTE: The data set WORK.PRED1 has 25 observations and 23 variables.
+NOTE: PROC SORT statement used.
+92         proc print data=PRED1;
+93           var id n p1raw p1 p1l p1u;
+94           run;
+NOTE: PROC PRINT data=WORK.PRED1
+
+NOTE: PROC PRINT completed: 25 observations printed, 6 variables
+95
+96
+97         %m(yd1, eta2, "2. Comparative", PRED2);
+NOTE: PROC NLMIXED data=WORK.A
+
+NOTE: GCONV convergence criterion satisfied.
+NOTE: Wrote NLMIXED dataset: WORK.PRED2 (25 rows)
+NOTE: PROC NLMIXED completed.
+98
+99         data PRED2;
+100          set PRED2;
+101          p2 = 1/(1+exp(-eta2));
+102          p2l = 1/(1+exp(-lower));
+103          p2u = 1/(1+exp(-upper));
+104          run;
+NOTE: DATA WORK.PRED2
+
+
+NOTE: There were 25 observations read from the data set WORK.PRED2.
+NOTE: The data set WORK.PRED2 has 25 observations and 23 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+105
+106        proc sort data=PRED2; by n id; run;
+NOTE: PROC SORT data=WORK.PRED2
+
+NOTE: There were 25 observations read from the data set WORK.PRED2.
+NOTE: The data set WORK.PRED2 has 25 observations and 23 variables.
+NOTE: PROC SORT statement used.
+107        proc print data=PRED2;
+108          var id n p2raw p2 p2l p2u;
+109          run;
+NOTE: PROC PRINT data=WORK.PRED2
+
+NOTE: PROC PRINT completed: 25 observations printed, 6 variables
+110
+111        data PRED;
+112          merge PRED1 PRED2;
+113          run;
+NOTE: DATA WORK.PRED
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: There were 25 observations read from the data set WORK.PRED1.
+NOTE: There were 25 observations read from the data set WORK.PRED2.
+NOTE: The data set WORK.PRED has 25 observations and 27 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+114
+115        title2 "Both";
+116        proc print data=PRED;
+117          var id n p1raw p1 p1l p1u p2raw p2 p2l p2u;
+118          run;
+NOTE: PROC PRINT data=WORK.PRED
+
+NOTE: PROC PRINT completed: 25 observations printed, 10 variables

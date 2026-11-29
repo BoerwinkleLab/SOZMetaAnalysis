@@ -1,0 +1,900 @@
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     1
+                                 1. proc freq exact CI for the odds ratio in each table
+
+---------------------------------------------------- study=MOD0_C17 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                  Table of row by col
+
+                                          row       col
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       2|  Total
+                                          ---------+--------+--------+
+                                                 1 |      4 |      6 |     10
+                                                   |   9.52 |  14.29 |  23.81
+                                                   |  40.00 |  60.00 |
+                                                   |  66.67 |  16.67 |
+                                          ---------+--------+--------+
+                                                 2 |      2 |     30 |     32
+                                                   |   4.76 |  71.43 |  76.19
+                                                   |   6.25 |  93.75 |
+                                                   |  33.33 |  83.33 |
+                                          ---------+--------+--------+
+                                          Total           6       36       42
+                                                      14.29    85.71   100.00
+
+
+                                           Statistics for Table of row by col
+
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                          10.0000
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                 1.4803
+                                      95% Upper Conf Limit                67.5536
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                 1.0605
+                                      95% Upper Conf Limit               124.3995
+
+                                                    Sample Size = 42
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     2
+                                 1. proc freq exact CI for the odds ratio in each table
+
+---------------------------------------------------- study=MOD1_B10 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                  Table of row by col
+
+                                          row       col
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       2|  Total
+                                          ---------+--------+--------+
+                                                 1 |     12 |      6 |     18
+                                                   |  27.27 |  13.64 |  40.91
+                                                   |  66.67 |  33.33 |
+                                                   |  54.55 |  27.27 |
+                                          ---------+--------+--------+
+                                                 2 |     10 |     16 |     26
+                                                   |  22.73 |  36.36 |  59.09
+                                                   |  38.46 |  61.54 |
+                                                   |  45.45 |  72.73 |
+                                          ---------+--------+--------+
+                                          Total          22       22       44
+                                                      50.00    50.00   100.00
+
+
+                                           Statistics for Table of row by col
+
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                           3.2000
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                 0.9088
+                                      95% Upper Conf Limit                11.2679
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                 0.7765
+                                      95% Upper Conf Limit                13.7751
+
+                                                    Sample Size = 44
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     3
+                                 1. proc freq exact CI for the odds ratio in each table
+
+---------------------------------------------------- study=MOD1_R16 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                  Table of row by col
+
+                                          row       col
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       2|  Total
+                                          ---------+--------+--------+
+                                                 1 |      0 |      3 |      3
+                                                   |   0.00 |   8.82 |   8.82
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |   9.68 |
+                                          ---------+--------+--------+
+                                                 2 |      3 |     28 |     31
+                                                   |   8.82 |  82.35 |  91.18
+                                                   |   9.68 |  90.32 |
+                                                   | 100.00 |  90.32 |
+                                          ---------+--------+--------+
+                                          Total           3       31       34
+                                                       8.82    91.18   100.00
+
+
+                                           Statistics for Table of row by col
+
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                           0.0000
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                      .
+                                      95% Upper Conf Limit                      .
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                 0.0000
+                                      95% Upper Conf Limit                32.2546
+
+                                                    Sample Size = 34
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     4
+                                 1. proc freq exact CI for the odds ratio in each table
+
+---------------------------------------------------- study=MOD3_K19 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                  Table of row by col
+
+                                          row       col
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       2|  Total
+                                          ---------+--------+--------+
+                                                 1 |     18 |      7 |     25
+                                                   |  36.73 |  14.29 |  51.02
+                                                   |  72.00 |  28.00 |
+                                                   |  69.23 |  30.43 |
+                                          ---------+--------+--------+
+                                                 2 |      8 |     16 |     24
+                                                   |  16.33 |  32.65 |  48.98
+                                                   |  33.33 |  66.67 |
+                                                   |  30.77 |  69.57 |
+                                          ---------+--------+--------+
+                                          Total          26       23       49
+                                                      53.06    46.94   100.00
+
+
+                                           Statistics for Table of row by col
+
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                           5.1429
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                 1.5220
+                                      95% Upper Conf Limit                17.3775
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                 1.3153
+                                      95% Upper Conf Limit                20.8329
+
+                                                    Sample Size = 49
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     5
+                                 1. proc freq exact CI for the odds ratio in each table
+
+---------------------------------------------------- study=MOD3_L14 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                  Table of row by col
+
+                                          row       col
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       2|  Total
+                                          ---------+--------+--------+
+                                                 1 |      1 |      5 |      6
+                                                   |   3.45 |  17.24 |  20.69
+                                                   |  16.67 |  83.33 |
+                                                   |  33.33 |  19.23 |
+                                          ---------+--------+--------+
+                                                 2 |      2 |     21 |     23
+                                                   |   6.90 |  72.41 |  79.31
+                                                   |   8.70 |  91.30 |
+                                                   |  66.67 |  80.77 |
+                                          ---------+--------+--------+
+                                          Total           3       26       29
+                                                      10.34    89.66   100.00
+
+
+                                           Statistics for Table of row by col
+
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                           2.1000
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                 0.1574
+                                      95% Upper Conf Limit                28.0212
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                 0.0297
+                                      95% Upper Conf Limit                47.1224
+
+                                                    Sample Size = 29
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     6
+                                 1. proc freq exact CI for the odds ratio in each table
+
+---------------------------------------------------- study=MOD4_B17 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                  Table of row by col
+
+                                          row       col
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       2|  Total
+                                          ---------+--------+--------+
+                                                 1 |      0 |      2 |      2
+                                                   |   0.00 |   5.56 |   5.56
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |   6.90 |
+                                          ---------+--------+--------+
+                                                 2 |      7 |     27 |     34
+                                                   |  19.44 |  75.00 |  94.44
+                                                   |  20.59 |  79.41 |
+                                                   | 100.00 |  93.10 |
+                                          ---------+--------+--------+
+                                          Total           7       29       36
+                                                      19.44    80.56   100.00
+
+
+                                           Statistics for Table of row by col
+
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                           0.0000
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                      .
+                                      95% Upper Conf Limit                      .
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                 0.0000
+                                      95% Upper Conf Limit                23.0479
+
+                                                    Sample Size = 36
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     7
+                                 1. proc freq exact CI for the odds ratio in each table
+
+---------------------------------------------------- study=MOD4_B19 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                                  Table of row by col
+
+                                          row       col
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       2|  Total
+                                          ---------+--------+--------+
+                                                 1 |     38 |      1 |     39
+                                                   |  59.38 |   1.56 |  60.94
+                                                   |  97.44 |   2.56 |
+                                                   |  92.68 |   4.35 |
+                                          ---------+--------+--------+
+                                                 2 |      3 |     22 |     25
+                                                   |   4.69 |  34.38 |  39.06
+                                                   |  12.00 |  88.00 |
+                                                   |   7.32 |  95.65 |
+                                          ---------+--------+--------+
+                                          Total          41       23       64
+                                                      64.06    35.94   100.00
+
+
+                                           Statistics for Table of row by col
+
+
+                                                       Odds Ratio
+
+                                      Odds Ratio                         278.6667
+
+                                      Asymptotic Conf Limits
+                                      95% Lower Conf Limit                27.2958
+                                      95% Upper Conf Limit              2844.9483
+
+                                      Exact Conf Limits
+                                      95% Lower Conf Limit                24.0073
+                                      95% Upper Conf Limit             11765.0331
+
+                                                    Sample Size = 64
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     8
+                                         2. proc logistic, exactonly, by study
+
+
+---------------------------------------------- BY Group: study=MOD0_C17 ----------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            42
+                                         Sum of Frequencies Used            42
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                         6
+                                                 2  Nonevent                     36
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD0_C17                  
+                                          compar    0                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           6.9187    0.0214    0.0115
+                                            Probability     0.0199    0.0214    0.0115
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1            9.243       1.060    124.400    0.0429
+
+
+---------------------------------------------- BY Group: study=MOD1_B10 ----------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            44
+                                         Sum of Frequencies Used            44
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                        22
+                                                 2  Nonevent                     22
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD1_B10                  
+                                          compar    1                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           3.3077    0.1243    0.1008
+                                            Probability     0.0469    0.1243    0.1008
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1            3.112       0.777     13.775    0.1243
+
+
+---------------------------------------------- BY Group: study=MOD1_R16 ----------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            34
+                                         Sum of Frequencies Used            34
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                         3
+                                                 2  Nonevent                     31
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD1_R16                  
+                                          compar    1                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           0.3091    1.0000    0.6244
+                                            Probability     0.7512    1.0000    0.6244
+
+                                                   Exact Odds Ratios                            
+
+                                                                 95% Confidence Limits
+                        Parameter            Estimate                 Lower      Upper   p-Value
+                        ---------  --------  --------  --------  ----------  ---------  --------
+                        row        1            2.716         *       0.000     21.863    0.7512
+
+                         Note: * indicates a median unbiased estimate and a one-sided p-value.
+
+
+---------------------------------------------- BY Group: study=MOD3_K19 ----------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            49
+                                         Sum of Frequencies Used            49
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                        26
+                                                 2  Nonevent                     23
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD3_K19                  
+                                          compar    3                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           7.2005    0.0101    0.0071
+                                            Probability     0.0061    0.0101    0.0071
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1            4.955       1.315     20.833    0.0145
+
+
+---------------------------------------------- BY Group: study=MOD3_L14 ----------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            29
+                                         Sum of Frequencies Used            29
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                         3
+                                                 2  Nonevent                     26
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD3_L14                  
+                                          compar    3                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           0.3148    1.0000    0.7923
+                                            Probability     0.4154    0.5153    0.3076
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1            2.038       0.030     47.122    1.0000
+
+
+---------------------------------------------- BY Group: study=MOD4_B17 ----------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            36
+                                         Sum of Frequencies Used            36
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                         7
+                                                 2  Nonevent                     29
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD4_B17                  
+                                          compar    4                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           0.4970    1.0000    0.6778
+                                            Probability     0.6444    1.0000    0.6778
+
+                                                   Exact Odds Ratios                            
+
+                                                                 95% Confidence Limits
+                        Parameter            Estimate                 Lower      Upper   p-Value
+                        ---------  --------  --------  --------  ----------  ---------  --------
+                        row        1            1.701         *       0.000     14.933    0.6444
+
+                         Note: * indicates a median unbiased estimate and a one-sided p-value.
+
+
+---------------------------------------------- BY Group: study=MOD4_B19 ----------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            64
+                                         Sum of Frequencies Used            64
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                        41
+                                                 2  Nonevent                     23
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD4_B19                  
+                                          compar    4                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score          47.5460    <.0001    <.0001
+                                            Probability   0.000000    <.0001    <.0001
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate      Lower       Upper   p-Value
+                             ---------  --------  --------  ---------  ----------  --------
+                             row        1          221.743     24.007   11765.033    <.0001
+
+
+                                           g013.sas:                               08:36 Sunday, November 29, 2026     9
+                                3. Homogeniety of the O.R. assumed, exactonly, by compar
+
+
+------------------------------------------------- BY Group: compar=0 -------------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         2
+                                         Number of Observations Used         2
+                                         Sum of Frequencies Read            42
+                                         Sum of Frequencies Used            42
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                         6
+                                                 2  Nonevent                     36
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD0_C17                  
+                                          compar    0                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           6.9187    0.0214    0.0115
+                                            Probability     0.0199    0.0214    0.0115
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1            9.243       1.060    124.400    0.0429
+
+
+------------------------------------------------- BY Group: compar=1 -------------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         4
+                                         Number of Observations Used         4
+                                         Sum of Frequencies Read            78
+                                         Sum of Frequencies Used            78
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                        25
+                                                 2  Nonevent                     53
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD1_B10                 1
+                                                    MOD1_R16                 0
+                                          compar    1                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           2.5382    0.1447    0.1119
+                                            Probability     0.0656    0.1447    0.1119
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1            2.506       0.691      9.319    0.1888
+
+
+------------------------------------------------- BY Group: compar=3 -------------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         4
+                                         Number of Observations Used         4
+                                         Sum of Frequencies Read            78
+                                         Sum of Frequencies Used            78
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                        29
+                                                 2  Nonevent                     49
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD3_K19                 1
+                                                    MOD3_L14                 0
+                                          compar    3                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score           7.3250    0.0087    0.0058
+                                            Probability     0.0057    0.0087    0.0058
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1            4.180       1.291     14.359    0.0142
+
+
+------------------------------------------------- BY Group: compar=4 -------------------------------------------------
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                    WORK.B          
+                                      Response Variable (Events)  y               
+                                      Response Variable (Trials)  m               
+                                      Model                       binary logit    
+                                      Optimization Technique      Fisher's scoring
+
+                                         Number of Observations Read         4
+                                         Number of Observations Used         4
+                                         Sum of Frequencies Read           100
+                                         Sum of Frequencies Used           100
+
+                                                    Response Profile               
+
+                                     Ordered Value  Binary Outcome  Total Frequency
+                                     -------------  --------------  ---------------
+                                                 1  Event                        48
+                                                 2  Nonevent                     52
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          study     MOD4_B17                 1
+                                                    MOD4_B19                 0
+                                          compar    4                         
+                                          row       1                        1
+                                                    2                        0
+
+                                               Exact Conditional Analysis             
+                                                Exact Conditional Tests               
+
+                                                                         p-Value
+                                  Effect    Test         Statistic     Exact       Mid
+                                  --------  -----------  ---------  --------  --------
+                                  row       Score          41.2261    <.0001    <.0001
+                                            Probability   0.000000    <.0001    <.0001
+
+                                                   Exact Odds Ratios                       
+
+                                                            95% Confidence Limits
+                             Parameter            Estimate       Lower      Upper   p-Value
+                             ---------  --------  --------  ----------  ---------  --------
+                             row        1           48.002      10.384    334.190    <.0001
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_g001_descriptive",
+  "source_file": "g001.sas",
+  "source_blob_sha": "c519d1bf23bb08e46e6061147201e1010bb2015a",
+  "source_commit": "be5b8a2364710d916d715145de489032d01575bd",
+  "notes": "Descriptive listing of the 25-study 2x2 table data; ma_data.csv replaced by an inline datalines step with identical rows"
+}

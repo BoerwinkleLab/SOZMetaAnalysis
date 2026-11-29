@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_g003_empirical_logit_or",
+  "source_file": "g003.sas",
+  "source_blob_sha": "1a697be0d289e26668b0f6ec284be9f17c297eb1",
+  "source_commit": "be5b8a2364710d916d715145de489032d01575bd",
+  "notes": "Empirical logistic odds ratios with 0.5 continuity; ma_data.csv replaced by inline datalines"
+}

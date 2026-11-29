@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_g007_nlmixed_two_random",
+  "source_file": "g007.sas",
+  "source_blob_sha": "747f57b7c1b1c022b9a42c30f72dba60d33059b6",
+  "source_commit": "be5b8a2364710d916d715145de489032d01575bd",
+  "notes": "NLMIXED two random effects with Mardia root joint model; ma_data.csv replaced by inline datalines"
+}

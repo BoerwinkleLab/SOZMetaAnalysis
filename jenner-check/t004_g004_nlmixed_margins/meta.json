@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_g004_nlmixed_margins",
+  "source_file": "g004.sas",
+  "source_blob_sha": "7a2139531f51ef6b9d062a359ecfd2420203efc3",
+  "source_commit": "be5b8a2364710d916d715145de489032d01575bd",
+  "notes": "Separate NLMIXED random-intercept models via macro m; ma_data.csv replaced by inline datalines"
+}

@@ -1,0 +1,109 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          %let progname = g001.sas;
+4          ods pdf file = "g001.pdf"  style=styles.journal;
+5
+6          * input: ma_data2.csv
+7          * does: - Descriptive
+8          *********************************************;
+9          libname X "";
+NOTE: Library X assigned path=.
+10         title "&progname:";
+11         %let csv = ma_data.csv;
+12         *********************************************;
+13
+14         title2 "&csv";
+15         data A;
+16           infile datalines dsd truncover;
+17           length id $ 32;
+18           input id $ modality modality_type a b c d;
+19           datalines;
+45         ;
+46         run;
+NOTE: DATA WORK.A
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: The data set WORK.A has 25 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+47
+48         data A;
+49           set A (rename=(a=y11 b=y10 c=y01 d=y00)); * rows=rsfMRI, cols=comparative;
+50
+51           n = y00 + y01 + y10 + y11;
+52           y0d = y00 + y01;
+53           yd0 = y00 + y10;
+54           y1d = y10 + y11;
+55           yd1 = y01 + y11;
+56
+57           if ( 5 = modality) then modality = 1; else
+58           if (14 = modality) then modality = 4;
+59           label modality = "Modality (0/1/2/3/4)";
+60
+61           zero_margins = (0 = y0d) + (0 = y1d) + (0 = yd0) + (0 = yd1);
+62           label zero_margins = "Count of zero margins";
+63
+64           label y11 = "a";
+65           label y10 = "b";
+66           label y01 = "c";
+67           label y00 = "d";
+68
+69           run;
+NOTE: DATA WORK.A
+
+
+NOTE: There were 25 observations read from the data set WORK.A.
+NOTE: The data set WORK.A has 25 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+70
+71         proc contents data = A order=varnum noprint out=C(rename= name=variable); run;
+NOTE: PROC CONTENTS data=WORK.A
+
+NOTE: The data set WORK.C has 13 observations and 41 variables.
+72         title2 "Variables";
+73         proc print data=C;  var label type length format; id variable; run;
+NOTE: PROC PRINT data=WORK.C
+
+NOTE: PROC PRINT completed: 13 observations printed, 5 variables
+74
+75         proc sort data=A; by id n; run;
+NOTE: PROC SORT data=WORK.A
+
+NOTE: There were 25 observations read from the data set WORK.A.
+NOTE: The data set WORK.A has 25 observations and 13 variables.
+NOTE: PROC SORT statement used.
+76         title2 "Sorted by id";
+77         proc print    data=A;
+78           var  id y00 y01 y10 y11 n zero_margins modality;
+79           sum     y00 y01 y10 y11 n;
+80           run;
+NOTE: PROC PRINT data=WORK.A
+
+NOTE: PROC PRINT completed: 25 observations printed, 8 variables
+81
+82         proc sort data=A; by n id; run;
+NOTE: PROC SORT data=WORK.A
+
+NOTE: There were 25 observations read from the data set WORK.A.
+NOTE: The data set WORK.A has 25 observations and 13 variables.
+NOTE: PROC SORT statement used.
+83         title2 "Sorted by n";
+84         proc print    data=A;
+85           var  id y00 y01 y10 y11 n zero_margins;
+86           sum     y00 y01 y10 y11 n;
+87           run;
+NOTE: PROC PRINT data=WORK.A
+
+NOTE: PROC PRINT completed: 25 observations printed, 7 variables
+88
+89         title2 "Modality";
+90         proc freq data=A;
+91           tables modality * modality_type / missing nocol norow nopercent;
+92           run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
